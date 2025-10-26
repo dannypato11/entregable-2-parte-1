@@ -1,0 +1,24 @@
+.tabla-estilo {
+    border-collapse: collapse;
+    width: 80%;
+    margin-top: 20px;
+   background-color: rgb(247, 245, 143);
+}
+
+.tabla-estilo, .tabla-estilo th, .tabla-estilo td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: left;
+    }
+    
+main {
+  padding-left: 15px;
+  padding-right: 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+body {
+    margin: 40px;      /* separa del borde de la pantalla */
+    padding: 40px;     /* separa el texto del borde interno */
+}
